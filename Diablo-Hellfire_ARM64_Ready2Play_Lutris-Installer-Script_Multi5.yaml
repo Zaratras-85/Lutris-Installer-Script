@@ -8,7 +8,8 @@ slug: diablo
 steamid: null
 version: Ready2Play (aarch64)
 year: 1996
-notes: "- Nutzt Latest DevilutionX Open Source Engine (aarch64)\r\n- Multilingual"
+notes: "### Requires install 'libsdl2-image-2.0-0' before running this script ###\r
+  \n- Use Latest DevilutionX Open Source Engine (aarch64)\r\n- Multilingual"
 runner: linux
 script:
   files:
