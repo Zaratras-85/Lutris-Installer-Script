@@ -27,7 +27,6 @@ script:
     - execute:
         command: |
           set -e
-          # Falls das tar.gz einen Unterordner entpackt hat, Inhalte nach $GAMEDIR heben
           subcount=$(find "$GAMEDIR" -maxdepth 1 -mindepth 1 -type d | wc -l)
           if [ "$subcount" -eq 1 ]; then
             subdir=$(find "$GAMEDIR" -maxdepth 1 -mindepth 1 -type d)
@@ -37,7 +36,6 @@ script:
             fi
           fi
 
-          # Ausführbare Datei automatisch erkennen und verlinken, falls Name abweicht
           if [ ! -x "$GAMEDIR/ZeroHourUnbound" ]; then
             bin=$(find "$GAMEDIR" -maxdepth 2 -type f -executable ! -name "*.sh" | head -n 1)
             if [ -n "$bin" ]; then
