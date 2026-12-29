@@ -20,7 +20,7 @@ Deutsch:
 
 English:
 
-- For Orange Pi 5 Plus: Armbian  26.11.10 KDE vendor / Plaid Pi Plus 9.0 KDE vendor (Recommended)
+- For Orange Pi 5 Plus (RK35881 + Mali-G610): **[Armbian KDE resolute vendor](https://armbian.com/boards/orangepi5-plus)** / **[Plaid Pi Plus KDE resolute vendor](https://defcom5-rockchip.github.io/pi-desktop/download.html)** (Recommended)
 
    + DevolutionX requires 'libsdl2-image-2.0-0'
    ```
