@@ -6,7 +6,7 @@
 
 - Für Orange Pi 5/5B/5 Plus (RK3588 + Mali-G610):
 
-   + **[Armbian KDE resolute vendor+mainline](https://armbian.com/boards/orangepi5-plus)** (OS Verbugt)
+   + **[Armbian KDE resolute vendor+mainline](https://armbian.com/boards/orangepi5-plus)** (OS Verbugt 12.2026)
    + **[Plaid Pi Plus KDE resolute vendor](https://defcom5-rockchip.github.io/pi-desktop/download.html)** (Empfohlen)
 
      * DevolutionX Open Source Engine erfordert 'libsdl2-image-2.0-0'.
@@ -33,7 +33,7 @@
 
 - For Orange Pi 5/5B/5 Plus (RK3588 + Mali-G610):
 
-   + **[Armbian KDE resolute vendor+mainline](https://armbian.com/boards/orangepi5-plus)** (OS Buggy)
+   + **[Armbian KDE resolute vendor+mainline](https://armbian.com/boards/orangepi5-plus)** (OS Buggy 12.2026)
    + **[Plaid Pi Plus KDE resolute vendor](https://defcom5-rockchip.github.io/pi-desktop/download.html)** (Recommended)
 
      * DevolutionX open source engine requires 'libsdl2-image-2.0-0'.
