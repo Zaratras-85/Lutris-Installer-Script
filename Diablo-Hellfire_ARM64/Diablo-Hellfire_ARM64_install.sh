@@ -55,7 +55,7 @@ mkdir -p "$DESKTOP_DIR"
 [Desktop Entry]
 Type=Application
 Name=Diablo - Hellfire (ARM64)
-Comment=Play Diablo - Hellfire (DevilutionX)
+Comment=Play Diablo - Hellfire (DevilutionX engine)
 Exec=$BIN_PATH
 Path=$BIN_DIR
 EOF
