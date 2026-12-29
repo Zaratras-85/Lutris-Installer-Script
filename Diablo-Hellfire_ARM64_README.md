@@ -17,7 +17,7 @@ Deutsch:
      ```
       ln -s /usr/bin/7z /home/DeinName/.local/share/lutris/runtime/p7zip/7z
      ```
-     * **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/blob/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris ausführen
+     * Downloade **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/blob/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** & in Lutris ausführen
      * Genieße 'Diablo-Hellfire_ARM64'
 
 
@@ -36,5 +36,5 @@ English:
      ```
       ln -s /usr/bin/7z /home/YourName/.local/share/lutris/runtime/p7zip/7z
      ```
-     * Run **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/blob/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris
+     * Download & run **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/blob/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris
      * Enjoy 'Diablo-Hellfire_ARM64'
