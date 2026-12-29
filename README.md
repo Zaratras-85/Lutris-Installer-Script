@@ -16,7 +16,6 @@
 - Alle weiteren Informationen sind bereits in der YAML enthalten.
 
 ### Alles Scritpe sind unter Kubuntu 26.04 LTS & Lutris 0.53 arm64 getestet<br/>
- <br/>
 > [!NOTE]
 > **Repository in Bau**
 
