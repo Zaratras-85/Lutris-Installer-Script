@@ -17,7 +17,6 @@
 
 ### Alles Scritpe sind unter Kubuntu 26.04 LTS & Lutris 0.53 arm64 getestet<br/>
  <br/>
-
 > [!NOTE]
 > **Repository in Bau**
 
@@ -38,6 +37,5 @@
 
 ### All scripts have been tested under Kubuntu 26.04 LTS & Lutris 0.53 arm64<br/>
  <br/>
-
 > [!NOTE]
 > **Repository under construction**
