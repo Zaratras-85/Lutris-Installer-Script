@@ -4,7 +4,7 @@
 
 Deutsch:
 
-- Für Orange Pi 5 Plus: Armbian  26.11.10 / Plaid Pi Plus 9.0 vendorLutris 0.5.22 Set Symlink to 7z because it is outdated
+- Für Orange Pi 5 Plus: Armbian  26.11.10 KDE vendor / Plaid Pi Plus 9.0 KDE vendor
 
    + DevolutionX erfordert 'libsdl2-image-2.0-0'
    ```
