@@ -17,6 +17,9 @@ curl -fL "$DEVILUTIONX_URL" -o "$TMPDIR/devilutionx.tar.xz"
 echo "Downloading 'Diablo-Hellfire'..."
 curl -fL "$DATA_URL" -o "$TMPDIR/Diablo-Hellfire.zip"
 
+echo "Downloading 'Diablo-Hellfire_Icon' to $GAMEDIR ..."
+curl -fL "$ICON_URL" -o "$$GAMEDIR"
+
 echo "Installing 'Diablo-Hellfire' to $GAMEDIR ..."
 tar -xf "$TMPDIR/devilutionx.tar.xz" -C "$GAMEDIR"
 
