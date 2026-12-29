@@ -15,7 +15,7 @@ Deutsch:
        ```
      * Starte entweder den bash-installer.
        ```
-       curl -fsSL https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/main/Diablo-Hellfire_ARM64_Ready2Play.sh | bash -s -- "$HOME/Games/Diablo-Hellfire"
+       curl -fsSL https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/main/Diablo-Hellfire_ARM64/Diablo-Hellfire_ARM64_Ready2Play.sh | bash -s -- "$HOME/Games/Diablo-Hellfire"
        ```
      * Oder mit Lutris 0.5.22. Hinweis: Lutris setzt Symlink auf 7z falsch, da diese veraltet ist.
        ```
@@ -39,7 +39,7 @@ English:
        ```
      * Either start the bash-installer.
        ```
-       curl -fsSL https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/main/Diablo-Hellfire_ARM64_Ready2Play.sh | bash -s -- "$HOME/Games/Diablo-Hellfire"
+       curl -fsSL https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/main/Diablo-Hellfire_ARM64/Diablo-Hellfire_ARM64_Ready2Play.sh | bash -s -- "$HOME/Games/Diablo-Hellfire"
        ```
      * Or with Lutris 0.5.22. Note: Lutris sets Symlink to 7z incorrectly because it is outdated.
        ```
