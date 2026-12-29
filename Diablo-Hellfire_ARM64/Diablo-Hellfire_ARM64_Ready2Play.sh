@@ -18,7 +18,8 @@ echo "Downloading 'Diablo-Hellfire'..."
 curl -fL "$DATA_URL" -o "$TMPDIR/Diablo-Hellfire.zip"
 
 echo "Downloading 'Diablo-Hellfire_Icon' to $GAMEDIR ..."
-curl -fL "$ICON_URL" -o "$$GAMEDIR"
+ICON_FILE="$GAMEDIR/diablo.png"
+curl -fL "$ICON_URL" -o "$ICON_FILE"
 
 echo "Installing 'Diablo-Hellfire' to $GAMEDIR ..."
 tar -xf "$TMPDIR/devilutionx.tar.xz" -C "$GAMEDIR"
@@ -40,27 +41,32 @@ fi
 chmod +x "$BIN_PATH"
 BIN_DIR="$(dirname "$BIN_PATH")"
 
-ICON_PATH="$(find "$GAMEDIR" -type f \( -iname "devilutionx.png" -o -iname "diablo*.png" -o -iname "*.png" \) | head -n 1 || true)"
-ICON_LINE=""
-if [ -n "$ICON_PATH" ]; then
-  ICON_LINE="Icon=$ICON_PATH"
+ICON_PATH="$ICON_FILE"
+if [ ! -s "$ICON_PATH" ]; then
+  ICON_PATH="$(find "$GAMEDIR" -type f \( -iname "devilutionx.png" -o -iname "diablo*.png" -o -iname "*.png" \) | head -n 1 || true)"
 fi
 
 DESKTOP_DIR="$HOME/.local/share/applications"
 DESKTOP_FILE="$DESKTOP_DIR/diablo-hellfire.desktop"
 mkdir -p "$DESKTOP_DIR"
 
-cat > "$DESKTOP_FILE" <<EOF
+{
+  cat <<EOF
 [Desktop Entry]
 Type=Application
 Name=Diablo - Hellfire
 Comment=Play Diablo - Hellfire (DevilutionX)
 Exec=$BIN_PATH
 Path=$BIN_DIR
-ICON=$BIN_PATH
+EOF
+  if [ -n "$ICON_PATH" ]; then
+    echo "Icon=$ICON_PATH"
+  fi
+  cat <<EOF
 Terminal=false
 Categories=Game;RolePlaying;
 EOF
+} > "$DESKTOP_FILE"
 
 chmod +x "$DESKTOP_FILE"
 
