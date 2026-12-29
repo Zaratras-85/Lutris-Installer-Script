@@ -19,7 +19,7 @@ Deutsch:
        ```
      * bash-uninstaller
        ```
-       curl -L -O https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/b41087e8b5fc66b03fdd0d147e48bf35fc670271/Diablo-Hellfire_ARM64/Diablo-Hellfire_ARM64_unistall.sh | bash
+       curl -fsSL https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/main/Diablo-Hellfire_ARM64/Diablo-Hellfire_ARM64_unistall.sh | bash
        ```
      * oder 'Diablo-Hellfire' mit Lutris 0.5.22 intallieren.
        ```
@@ -46,7 +46,7 @@ English:
        ```
      * bash-uninstaller
        ```
-       curl -L -O https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/b41087e8b5fc66b03fdd0d147e48bf35fc670271/Diablo-Hellfire_ARM64/Diablo-Hellfire_ARM64_unistall.sh | bash
+       curl -fsSL https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/main/Diablo-Hellfire_ARM64/Diablo-Hellfire_ARM64_unistall.sh | bash
        ``` 
      * or install 'Diablo-Hellfire' with Lutris 0.5.22.
        ```
