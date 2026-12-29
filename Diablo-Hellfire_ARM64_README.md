@@ -2,7 +2,7 @@
 # Diablo-Hellfire_ARM64 dependencies:
 
 
-### Deutsch:
+### Deutsch
 
 - Für Orange Pi 5/5B/5 Plus (RK3588 + Mali-G610):
 
@@ -29,7 +29,7 @@
      * Genieße 'Diablo-Hellfire_ARM64'.
 
 
-### English:
+### English
 
 - For Orange Pi 5/5B/5 Plus (RK3588 + Mali-G610):
 
