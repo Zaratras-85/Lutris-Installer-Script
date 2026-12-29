@@ -13,4 +13,4 @@ Deutsch:
  ```
   ln -s /usr/bin/7z /home/zaratras/.local/share/lutris/runtime/p7zip/7z
  ```
- + **[Diablo-Hellfire_ARM64.yaml](https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/refs/heads/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris ausführen
+ + **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/raw/refs/heads/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris ausführen
