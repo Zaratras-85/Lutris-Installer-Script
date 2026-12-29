@@ -19,7 +19,7 @@ script:
     - Tar_XZ: https://github.com/diasurgical/DevilutionX/releases/latest/download/devilutionx-linux-aarch64.tar.xz
     - Data: https://github.com/Zaratras-85/Lutris-Installer-Script/releases/download/v1.0.0/Diablo-Hellfire.zip
   game:
-    description: Creating Wine prefix...
+    description: Creating prefix...
     exe: $GAMEDIR/devilutionx
     working_dir: $GAMEDIR
   installer:
