@@ -16,10 +16,12 @@ script:
   files:
     - ZeroHour_Unbound: https://downloads.zerohourunbound.com/linux/ZeroHourUnbound-0.1.0-4cd1fadd-linux-x86_64.tar.gz
   game:
+    description: Creating prefix...
     exe: $GAMEDIR/ZeroHourUnbound
     working_dir: $GAMEDIR
   installer:
     - extract:
+        description: Installing 'ZeroHour Unbound'...
         file: ZeroHour_Unbound
         dst: $GAMEDIR
     - execute:
