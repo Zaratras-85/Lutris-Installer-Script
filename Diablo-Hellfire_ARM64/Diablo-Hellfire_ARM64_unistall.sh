@@ -21,7 +21,7 @@ if [ -d "$SAVE_DIR" ]; then
   if [ "$PURGE_SAVES" -eq 1 ]; then
     rm -rf "$SAVE_DIR"
   elif [ -t 0 ]; then
-    read -r -p "Delete save_game and settings ($SAVE_DIR) as well? [Y/N" REPLY || REPLY=""
+    read -r -p "Delete save_game and settings ($SAVE_DIR) as well? [Y/N] " REPLY || REPLY=""
     case "$REPLY" in
       [jJyY]*) rm -rf "$SAVE_DIR" ;;
     esac
@@ -47,32 +47,6 @@ fi
 echo "Diablo - Hellfire has been removed."
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-#!/usr/bin/env bash
-set -euo pipefail
-
-GAMEDIR="${1:-$HOME/Games/Diablo-Hellfire}"
-DESKTOP_FILE="$HOME/.local/share/applications/diablo-hellfire.desktop"
-SAVE_DIR="$HOME/.local/share/diasurgical/devilution"
-
-rm -rf "$GAMEDIR" "$DESKTOP_FILE"
-
-if [ -d "$SAVE_DIR" ]; then
-  read -r -p "Delete save_game and settings ($SAVE_DIR) as well? [Y/N] " REPLY
-  case "$REPLY" in
-    [jJyY]*) rm -rf "$SAVE_DIR" ;;
   esac
 fi
 
