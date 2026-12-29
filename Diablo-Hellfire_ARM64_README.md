@@ -11,7 +11,7 @@
 
      * DevolutionX Open Source Engine erfordert 'libsdl2-image-2.0-0'.
        ```bash
-       sudo apt update && sudo apt install libsdl2-image-2.0-0 -y#!/usr/bin/env bash
+       sudo apt update && sudo apt install libsdl2-image-2.0-0 -y
        ```
      * Starte entweder den bash-installer
        ```bash
