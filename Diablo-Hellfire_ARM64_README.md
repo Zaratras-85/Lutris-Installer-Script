@@ -37,7 +37,7 @@ English:
        ```
        sudo apt update && sudo apt install libsdl2-image-2.0-0 -y
        ```
-     * Either start the bash installer.
+     * Either start the bash-installer.
        ```
        curl -fsSL https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/main/Diablo-Hellfire_ARM64_Ready2Play.sh | bash -s -- "$HOME/Games/Diablo-Hellfire"
        ```
