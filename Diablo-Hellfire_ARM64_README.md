@@ -4,7 +4,7 @@
 
 Deutsch:
 
-- Für Orange Pi 5 Plus: Armbian  26.11.10 / Plaid Pi Plus 9.0 vendor    
+- Für Orange Pi 5 Plus: Armbian  26.11.10 / Plaid Pi Plus 9.0 vendor  
    + DevolutionX benötigt 'libsdl2-image-2.0-0'
    ```
    sudo apt install libsdl2-image-2.0-0 -y
