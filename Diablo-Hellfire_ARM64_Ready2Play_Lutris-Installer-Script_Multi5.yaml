@@ -8,10 +8,11 @@ slug: diablo
 steamid: null
 version: Ready2Play (aarch64)
 year: 1996
-notes: "### Check 'libsdl2-image-2.0-0' before running this script ###\r
+notes: "### Check 'Diablo-Hellfire_ARM64_README' before running this script ###\r
   \n- Use Latest DevilutionX open source engine (aarch64)\r\n- Multilingual\r
   \nTestet on Orange Pi 5 Plus with:\
-  \ Armbian_26.11.10_6.1.172-vendor_KDE-Desktop_resolute_arm64"
+  \ - Armbian_26.11.10_6.1.172-vendor_KDE-Desktop_resolute_arm64\r\n- Plaid-\
+  \ -Pi_9.0_6.1.191-vendor_KDE-Desktop_resolute_arm64"
 runner: linux
 script:
   files:
