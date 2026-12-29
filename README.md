@@ -15,6 +15,13 @@
   betittelt.
 - Alle weiteren Informationen sind bereits in der YAML enthalten.
 
+### Alles Scritpe sind unter Kubuntu 26.04 LTS & Lutris 0.53 arm64 getestet<br/>
+ <br/>
+
+> [!NOTE]
+> **Repository in Bau**
+
+
 
 ### English
 
@@ -28,12 +35,9 @@
 - All further information is already included in the YAML.
 
 
-### Alles Scritpe sind unter Kubuntu 26.04 LTS & Lutris 0.53 arm64 getestet
+
 ### All scripts have been tested under Kubuntu 26.04 LTS & Lutris 0.53 arm64<br/>
  <br/>
-
-> [!NOTE]
-> **Repository in Bau**
 
 > [!NOTE]
 > **Repository under construction**
