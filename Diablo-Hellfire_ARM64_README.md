@@ -9,7 +9,7 @@ Deutsch:
    + **[Armbian KDE resolute vendor+mainline](https://armbian.com/boards/orangepi5-plus)** (Verbugt)
    + **[Plaid Pi Plus KDE resolute vendor](https://defcom5-rockchip.github.io/pi-desktop/download.html)** (Empfohlen)
 
-      * + DevolutionX erfordert 'libsdl2-image-2.0-0'
+     * DevolutionX erfordert 'libsdl2-image-2.0-0'
      ```
      sudo apt install libsdl2-image-2.0-0 -y
      ```
