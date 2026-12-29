@@ -4,7 +4,7 @@
 ## Simply download the YAML file and open it in Lutris
 
 
-Deutsch
+### Deutsch
 
 - Ready2Play Scripte laden das Game herunter und konfigureren alles. Du brauchst nichts weiter zu tun.
 - ISO-DL Scripte laden die ISO herunter und installieren alles. Nach der Installation werden die ISOs
@@ -16,7 +16,7 @@ Deutsch
 - Alle weiteren Informationen sind bereits in der YAML enthalten.
 
 
-English
+### English
 
 - Ready2Play scripts download the game and configure everything. You don't need to do anything else.
 - ISO-DL scripts download the ISO and install everything. After installation, the ISOs deleted. Downloads are
@@ -28,5 +28,12 @@ English
 - All further information is already included in the YAML.
 
 
-### Alles Scritpe sind unter Kubuntu 26.04 LTS & Lutris 0.53 getestet
-### All scripts have been tested under Kubuntu 26.04 LTS & Lutris 0.53
+### Alles Scritpe sind unter Kubuntu 26.04 LTS & Lutris 0.53 arm64 getestet
+### All scripts have been tested under Kubuntu 26.04 LTS & Lutris 0.53 arm64<br/>
+ <br/>
+
+> [!NOTE]
+> **Repository in Bau**
+
+> [!NOTE]
+> **Repository under construction**
