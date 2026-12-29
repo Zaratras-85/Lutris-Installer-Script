@@ -10,7 +10,7 @@ Deutsch:
    + **[Plaid Pi Plus KDE resolute vendor](https://defcom5-rockchip.github.io/pi-desktop/download.html)** (Empfohlen)
 
      * DevolutionX Open Source Engine erfordert 'libsdl2-image-2.0-0'.
-       ```
+       ```bash
        sudo apt update && sudo apt install libsdl2-image-2.0-0 -y#!/usr/bin/env bash
        ```
      * Starte entweder den bash-installer
