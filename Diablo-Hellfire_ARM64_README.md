@@ -4,7 +4,7 @@
 
 Deutsch:
 
-- Für Orange Pi 5 Plus: Armbian  26.11.10 KDE vendor / Plaid Pi Plus 9.0 KDE vendor
+- Für Orange Pi 5 Plus: Armbian  26.11.10 KDE vendor / Plaid Pi Plus 9.0 KDE vendor (Empfohlen)
 
    + DevolutionX erfordert 'libsdl2-image-2.0-0'
    ```
@@ -20,7 +20,7 @@ Deutsch:
 
 English:
 
-- For Orange Pi 5 Plus: Armbian  26.11.10 KDE vendor / Plaid Pi Plus 9.0 KDE vendor
+- For Orange Pi 5 Plus: Armbian  26.11.10 KDE vendor / Plaid Pi Plus 9.0 KDE vendor (Recommended)
 
    + DevolutionX requires 'libsdl2-image-2.0-0'
    ```
