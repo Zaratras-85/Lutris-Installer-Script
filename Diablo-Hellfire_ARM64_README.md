@@ -4,14 +4,29 @@
 
 Deutsch:
 
-- Für Orange Pi 5 Plus: Armbian  26.11.10 / Plaid Pi Plus 9.0 vendor
+- Für Orange Pi 5 Plus: Armbian  26.11.10 / Plaid Pi Plus 9.0 vendorLutris 0.5.22 Set Symlink to 7z because it is outdated
 
-   + DevolutionX benötigt 'libsdl2-image-2.0-0'
+   + DevolutionX erfordert 'libsdl2-image-2.0-0'
    ```
    sudo apt install libsdl2-image-2.0-0 -y
    ```
-   + Lutris 0.5.22 Symlink auf 7z setzen, da diese veraltet ist
+   + Lutris 0.5.22 setzt Symlink auf 7z falsch, da diese veraltet ist
    ```
-    ln -s /usr/bin/7z /home/zaratras/.local/share/lutris/runtime/p7zip/7z
+    ln -s /usr/bin/7z /home/DeinName/.local/share/lutris/runtime/p7zip/7z
    ```
    + **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/blob/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris ausführen
+
+
+English:
+
+- For Orange Pi 5 Plus: Armbian  26.11.10 KDE vendor / Plaid Pi Plus 9.0 KDE vendor
+
+   + DevolutionX requires 'libsdl2-image-2.0-0'
+   ```
+   sudo apt install libsdl2-image-2.0-0 -y
+   ```
+   + Lutris 0.5.22 sets Symlink to 7z incorrectly because it is outdated
+   ```
+    ln -s /usr/bin/7z /home/YourName/.local/share/lutris/runtime/p7zip/7z
+   ```
+   + Run **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/blob/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris
