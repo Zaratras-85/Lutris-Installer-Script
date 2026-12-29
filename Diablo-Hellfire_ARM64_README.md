@@ -19,8 +19,7 @@ Deutsch:
        ```
      * Oder mit Lutris 0.5.22. Hinweis: Lutris setzt Symlink auf 7z falsch, da diese veraltet ist.
        ```
-       sudo apt install lutris -y
-       ln -s /usr/bin/7z /home/DeinName/.local/share/lutris/runtime/p7zip/7z
+       sudo apt install lutris -y && ln -s /usr/bin/7z /home/DeinName/.local/share/lutris/runtime/p7zip/7z
        ```
      * Downloade **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/blob/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** & in Lutris ausführen.
      * Genieße 'Diablo-Hellfire_ARM64'.
@@ -43,8 +42,7 @@ English:
        ```
      * Or with Lutris 0.5.22. Note: Lutris sets Symlink to 7z incorrectly because it is outdated.
        ```
-       sudo apt install lutris -y
-       ln -s /usr/bin/7z /home/YourName/.local/share/lutris/runtime/p7zip/7z
+       sudo apt install lutris -y && ln -s /usr/bin/7z /home/YourName/.local/share/lutris/runtime/p7zip/7z
        ```
      * Download & run **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/blob/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris.
      * Enjoy 'Diablo-Hellfire_ARM64'.
