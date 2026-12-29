@@ -7,6 +7,7 @@ trap 'rm -rf "$TMPDIR"' EXIT
 
 DEVILUTIONX_URL="https://github.com/diasurgical/DevilutionX/releases/latest/download/devilutionx-linux-aarch64.tar.xz"
 DATA_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/releases/download/v1.0.0/Diablo-Hellfire.zip"
+ICON_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/raw/refs/heads/main/Diablo-Hellfire_ARM64/diablo.png"
 
 mkdir -p "$GAMEDIR"
 
@@ -53,7 +54,7 @@ Name=Diablo - Hellfire
 Comment=Play Diablo - Hellfire (DevilutionX)
 Exec=$BIN_PATH
 Path=$BIN_DIR
-$ICON_LINE
+ICON=$BIN_PATH
 Terminal=false
 Categories=Game;RolePlaying;
 EOF
