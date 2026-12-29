@@ -8,16 +8,17 @@ Deutsch:
 
    + **[Armbian KDE resolute vendor+mainline](https://armbian.com/boards/orangepi5-plus)** (Verbugt)
    + **[Plaid Pi Plus KDE resolute vendor](https://defcom5-rockchip.github.io/pi-desktop/download.html)** (Empfohlen)
+
       * + DevolutionX erfordert 'libsdl2-image-2.0-0'
-   ```
-   sudo apt install libsdl2-image-2.0-0 -y
-   ```
-   + Lutris 0.5.22 setzt Symlink auf 7z falsch, da diese veraltet ist
-   ```
-    ln -s /usr/bin/7z /home/DeinName/.local/share/lutris/runtime/p7zip/7z
-   ```
-   + **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/blob/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris ausführen
-   + Genieße 'Diablo-Hellfire_ARM64'
+     ```
+     sudo apt install libsdl2-image-2.0-0 -y
+     ```
+     * Lutris 0.5.22 setzt Symlink auf 7z falsch, da diese veraltet ist
+     ```
+      ln -s /usr/bin/7z /home/DeinName/.local/share/lutris/runtime/p7zip/7z
+     ```
+     * **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/blob/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris ausführen
+     * Genieße 'Diablo-Hellfire_ARM64'
 
 
 English:
@@ -26,13 +27,14 @@ English:
 
    + **[Armbian KDE resolute vendor+mainline](https://armbian.com/boards/orangepi5-plus)** (Buggy)
    + **[Plaid Pi Plus KDE resolute vendor](https://defcom5-rockchip.github.io/pi-desktop/download.html)** (Recommended)
+
      * DevolutionX requires 'libsdl2-image-2.0-0'
-   ```
-   sudo apt install libsdl2-image-2.0-0 -y
-   ```
-   + Lutris 0.5.22 sets Symlink to 7z incorrectly because it is outdated
-   ```
-    ln -s /usr/bin/7z /home/YourName/.local/share/lutris/runtime/p7zip/7z
-   ```
-   + Run **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/blob/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris
-   + Enjoy 'Diablo-Hellfire_ARM64'
+     ```
+     sudo apt install libsdl2-image-2.0-0 -y
+     ```
+     * Lutris 0.5.22 sets Symlink to 7z incorrectly because it is outdated
+     ```
+      ln -s /usr/bin/7z /home/YourName/.local/share/lutris/runtime/p7zip/7z
+     ```
+     * Run **[Diablo-Hellfire_ARM64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/blob/main/Diablo-Hellfire_ARM64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris
+     * Enjoy 'Diablo-Hellfire_ARM64'
