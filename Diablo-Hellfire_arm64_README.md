@@ -13,17 +13,18 @@
        ```bash
        sudo apt update && sudo apt install libsdl2-image-2.0-0 -y
        ```
-     * Starte entweder den **bash-installer**
+     * Starte entweder den **bash-installer** -> installiert 'Diablo - Helldire'
        ```bash
        curl -fsSL https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/main/Diablo-Hellfire_arm64/Diablo-Hellfire_arm64_install.sh | bash -s -- "$HOME/Games/Diablo-Hellfire"
        ```
-     * bash-uninstaller
+     * **bash-uninstaller** -> deinstalliert 'Diablo - Helldire'
        ```bash
        curl -fsSL https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/main/Diablo-Hellfire_arm64/Diablo-Hellfire_arm64_unistall.sh | bash
        ```
      * oder 'Diablo-Hellfire' mit Lutris 0.5.22 intallieren.
        ```bash
-       sudo apt install lutris -y && ln -s /usr/bin/7z /home/DeinName/.local/share/lutris/runtime/p7zip/7z
+       sudo apt install lutris -y
+       ln -s /usr/bin/7z /home/DEIN-NAME/.local/share/lutris/runtime/p7zip/7z
        ```
      * Downloade **[Diablo-Hellfire_arm64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/edit/main/Diablo-Hellfire_arm64/Diablo-Hellfire_arm64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** & in Lutris ausführen.
      * Genieße 'Diablo-Hellfire_arm64'.
@@ -40,17 +41,18 @@
        ```bash
        sudo apt update && sudo apt install libsdl2-image-2.0-0 -y
        ```
-     * Either start the **bash-installer**
+     * Either start the **bash-installer** -> installs 'Diablo - Helldire'
        ```bash
        curl -fsSL https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/main/Diablo-Hellfire_arm64/Diablo-Hellfire_arm64_Ready2Play.sh | bash -s -- "$HOME/Games/Diablo-Hellfire"
        ```
-     * bash-uninstaller
+     * **bash-uninstaller** -> uninstall 'Diablo - Helldire'
        ```bash
        curl -fsSL https://raw.githubusercontent.com/Zaratras-85/Lutris-Installer-Script/main/Diablo-Hellfire_arm64/Diablo-Hellfire_arm64_unistall.sh | bash
        ``` 
      * or install 'Diablo-Hellfire' with Lutris 0.5.22.
        ```bash
-       sudo apt install lutris -y && ln -s /usr/bin/7z /home/YourName/.local/share/lutris/runtime/p7zip/7z
+       sudo apt install lutris -y
+       ln -s /usr/bin/7z /home/YOUR-NAME/.local/share/lutris/runtime/p7zip/7z
        ```
      * Download & run **[Diablo-Hellfire_arm64.yaml](https://github.com/Zaratras-85/Lutris-Installer-Script/edit/main/Diablo-Hellfire_arm64/Diablo-Hellfire_arm64_Ready2Play_Lutris-Installer-Script_Multi5.yaml)** in Lutris.
      * Enjoy 'Diablo-Hellfire_arm64'.
