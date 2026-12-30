@@ -6,7 +6,7 @@ TMPDIR="$(mktemp -d)"
 trap 'rm -rf "$TMPDIR"' EXIT
 
 DEVILUTIONX_URL="https://github.com/diasurgical/DevilutionX/releases/latest/download/devilutionx-linux-aarch64.tar.xz"
-DATA_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/releases/download/v1.0.0/Diablo-Hellfire.zip"
+DATA_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/releases//latest/download/Diablo-Hellfire.tar.gz"
 ICON_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/raw/refs/heads/main/Diablo-Hellfire_ARM64/diablo.png"
 
 mkdir -p "$GAMEDIR"
@@ -25,7 +25,7 @@ echo "Installing 'Diablo-Hellfire' to $GAMEDIR ..."
 tar -xf "$TMPDIR/devilutionx.tar.xz" -C "$GAMEDIR"
 
 if command -v unzip >/dev/null 2>&1; then
-  unzip -o -q "$TMPDIR/Diablo-Hellfire.zip" -d "$GAMEDIR"
+  unzip -o -q "$TMPDIR/Diablo-Hellfire.tar.xz" -d "$GAMEDIR"
 elif command -v python3 >/dev/null 2>&1; then
   python3 -m zipfile -e "$TMPDIR/Diablo-Hellfire.zip" "$GAMEDIR"
 else
