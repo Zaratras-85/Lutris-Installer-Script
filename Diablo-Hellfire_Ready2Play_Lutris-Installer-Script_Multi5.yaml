@@ -12,7 +12,7 @@ notes: "- Use Latest DevilutionX open source engine\r\n- Multilingual"
 runner: linux
 script:
   files:
-    - AppImage: https://github.com/diasurgical/DevilutionX/releases/latest/download/devilutionx-linux-x86_64.appimage
+    - Engine: https://github.com/diasurgical/DevilutionX/releases/latest/download/devilutionx-linux-x86_64.appimage
     - Tar_GZ: https://github.com/Zaratras-85/Lutris-Installer-Script/releases//latest/download/Diablo-Hellfire.tar.gz
   game:
     description: Creating prefix...
@@ -21,7 +21,7 @@ script:
   installer:
     - move:
         description: Installing DevolutionX...
-        src: AppImage
+        src: Engine
         dst: $GAMEDIR/devilutionx.AppImage
     - chmodx: $GAMEDIR/devilutionx.AppImage
     - extract:
