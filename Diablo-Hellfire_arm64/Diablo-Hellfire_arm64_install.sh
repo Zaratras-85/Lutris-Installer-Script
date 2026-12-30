@@ -15,23 +15,17 @@ echo "Downloading DevilutionX (arm64)..."
 curl -fL "$DEVILUTIONX_URL" -o "$TMPDIR/devilutionx.tar.xz"
 
 echo "Downloading 'Diablo-Hellfire'..."
-curl -fL "$DATA_URL" -o "$TMPDIR/Diablo-Hellfire.tar.gz"
+curl -fL "$DATA_URL" -o "$TMPDIR/Diablo-Hellfire-v1.0.0_all.tar.gz"
 
 echo "Downloading 'Diablo-Hellfire_Icon' to $GAMEDIR ..."
 ICON_FILE="$GAMEDIR/diablo.png"
 curl -fL "$ICON_URL" -o "$ICON_FILE"
 
-echo "Installing 'Diablo-Hellfire' to $GAMEDIR ..."
+echo "Installing 'DevolutionX engine' to $GAMEDIR ..."
 tar -xf "$TMPDIR/devilutionx.tar.xz" -C "$GAMEDIR"
 
-if command -v unzip >/dev/null 2>&1; then
-  unzip -o -q "$TMPDIR/Diablo-Hellfire.tar.gz" -d "$GAMEDIR"
-elif command -v python3 >/dev/null 2>&1; then
-  python3 -m zipfile -e "$TMPDIR/Diablo-Hellfire.tar.gz" "$GAMEDIR"
-else
-  echo "Error: Neither 'unzip' nor 'python3' is installed." >&2
-  exit 1
-fi
+echo "Installing 'Diablo-Hellfire' to $GAMEDIR ..."
+tar -xf "$TMPDIR/Diablo-Hellfire-v1.0.0_all.tar.gz" -C "$GAMEDIR"
 
 BIN_PATH="$(find "$GAMEDIR" -type f -iname "devilutionx" | head -n 1 || true)"
 if [ -z "$BIN_PATH" ]; then
