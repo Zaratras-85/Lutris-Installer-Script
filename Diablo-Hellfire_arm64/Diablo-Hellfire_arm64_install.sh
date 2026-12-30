@@ -6,7 +6,7 @@ TMPDIR="$(mktemp -d)"
 trap 'rm -rf "$TMPDIR"' EXIT
 
 DEVILUTIONX_URL="https://github.com/diasurgical/DevilutionX/releases/latest/download/devilutionx-linux-aarch64.tar.xz"
-DATA_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/releases//latest/download/Diablo-Hellfire.tar.gz"
+DATA_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/releases//latest/download/Diablo-Hellfire-v1.0.0_all.tar.gz"
 ICON_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/raw/refs/heads/main/Diablo-Hellfire_arm64/diablo.png"
 
 mkdir -p "$GAMEDIR"
