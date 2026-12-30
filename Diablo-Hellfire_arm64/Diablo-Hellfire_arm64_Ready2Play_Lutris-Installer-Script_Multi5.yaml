@@ -8,7 +8,7 @@ slug: diablo
 steamid: null
 version: Ready2Play (arm64)
 year: 1996
-notes: "### Check 'Diablo-Hellfire_ARM64_README' before running this script ###\r
+notes: "### Check 'Diablo-Hellfire_arm64_README' before running this script ###\r
   \n- Use Latest DevilutionX open source engine (aarch64)\r\n- Multilingual\r
   \nTestet on Orange Pi 5 Plus with:\
   \ - Armbian_26.11.10_6.1.172-vendor_KDE-Desktop_resolute_arm64\r\n- Plaid-\
@@ -16,8 +16,8 @@ notes: "### Check 'Diablo-Hellfire_ARM64_README' before running this script ###\
 runner: linux
 script:
   files:
-    - Tar_XZ: https://github.com/diasurgical/DevilutionX/releases/latest/download/devilutionx-linux-aarch64.tar.xz
-    - Data: https://github.com/Zaratras-85/Lutris-Installer-Script/releases/download/v1.0.0/Diablo-Hellfire.zip
+    - Engine: https://github.com/diasurgical/DevilutionX/releases/latest/download/devilutionx-linux-aarch64.tar.xz
+    - Tar_XZ: https://github.com/Zaratras-85/Lutris-Installer-Script/releases/download/v1.0.0/Diablo-Hellfire.tar.gz
   game:
     description: Creating prefix...
     exe: $GAMEDIR/devilutionx
@@ -26,8 +26,8 @@ script:
     - extract:
         description: Installing DevolutionX...
         dst: $GAMEDIR/
-        src: Tar_XZ
+        src: Engine
     - extract:
         description: Installing 'Diablo-Hellfire'...
         dst: $GAMEDIR/
-        src: Data
+        src: Tar_XZ
