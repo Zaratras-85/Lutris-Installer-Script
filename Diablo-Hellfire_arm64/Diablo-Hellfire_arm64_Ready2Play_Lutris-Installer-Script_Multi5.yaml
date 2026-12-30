@@ -17,7 +17,7 @@ runner: linux
 script:
   files:
     - Engine: https://github.com/diasurgical/DevilutionX/releases/latest/download/devilutionx-linux-aarch64.tar.xz
-    - Tar_GZ: https://github.com/Zaratras-85/Lutris-Installer-Script/releases//latest/download/Diablo-Hellfire.tar.gz
+    - Data: https://github.com/Zaratras-85/Lutris-Installer-Script/releases//latest/download/Diablo-Hellfire-v1.0.0_all.zip
   game:
     description: Creating prefix...
     exe: $GAMEDIR/devilutionx
@@ -30,4 +30,4 @@ script:
     - extract:
         description: Installing 'Diablo-Hellfire'...
         dst: $GAMEDIR/
-        src: Tar_GZ
+        src: Data
