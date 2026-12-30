@@ -44,4 +44,4 @@ if command -v xdg-desktop-menu >/dev/null 2>&1; then
   xdg-desktop-menu forceupdate 2>/dev/null || true
 fi
 
-echo "Diablo - Hellfire has been removed."
+echo "Done! Diablo - Hellfire has been removed."
