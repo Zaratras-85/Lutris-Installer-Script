@@ -7,15 +7,15 @@ trap 'rm -rf "$TMPDIR"' EXIT
 
 DEVILUTIONX_URL="https://github.com/diasurgical/DevilutionX/releases/latest/download/devilutionx-linux-aarch64.tar.xz"
 DATA_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/releases//latest/download/Diablo-Hellfire.tar.gz"
-ICON_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/raw/refs/heads/main/Diablo-Hellfire_ARM64/diablo.png"
+ICON_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/raw/refs/heads/main/Diablo-Hellfire_arm64/diablo.png"
 
 mkdir -p "$GAMEDIR"
 
-echo "Downloading DevilutionX (aarch64)..."
+echo "Downloading DevilutionX (arm64)..."
 curl -fL "$DEVILUTIONX_URL" -o "$TMPDIR/devilutionx.tar.xz"
 
 echo "Downloading 'Diablo-Hellfire'..."
-curl -fL "$DATA_URL" -o "$TMPDIR/Diablo-Hellfire.zip"
+curl -fL "$DATA_URL" -o "$TMPDIR/Diablo-Hellfire.tar.gz"
 
 echo "Downloading 'Diablo-Hellfire_Icon' to $GAMEDIR ..."
 ICON_FILE="$GAMEDIR/diablo.png"
@@ -25,9 +25,9 @@ echo "Installing 'Diablo-Hellfire' to $GAMEDIR ..."
 tar -xf "$TMPDIR/devilutionx.tar.xz" -C "$GAMEDIR"
 
 if command -v unzip >/dev/null 2>&1; then
-  unzip -o -q "$TMPDIR/Diablo-Hellfire.tar.xz" -d "$GAMEDIR"
+  unzip -o -q "$TMPDIR/Diablo-Hellfire.tar.gz" -d "$GAMEDIR"
 elif command -v python3 >/dev/null 2>&1; then
-  python3 -m zipfile -e "$TMPDIR/Diablo-Hellfire.zip" "$GAMEDIR"
+  python3 -m zipfile -e "$TMPDIR/Diablo-Hellfire.tar.gz" "$GAMEDIR"
 else
   echo "Error: Neither 'unzip' nor 'python3' is installed." >&2
   exit 1
@@ -54,7 +54,7 @@ mkdir -p "$DESKTOP_DIR"
   cat <<EOF
 [Desktop Entry]
 Type=Application
-Name=Diablo - Hellfire (ARM64)
+Name=Diablo - Hellfire (arm64)
 Comment=Play Diablo - Hellfire (DevilutionX engine)
 Exec=$BIN_PATH
 Path=$BIN_DIR
