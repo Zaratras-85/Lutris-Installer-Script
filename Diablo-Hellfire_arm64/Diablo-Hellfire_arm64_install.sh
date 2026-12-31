@@ -6,7 +6,7 @@ TMPDIR="$(mktemp -d)"
 trap 'rm -rf "$TMPDIR"' EXIT
 
 DEVILUTIONX_URL="https://github.com/diasurgical/DevilutionX/releases/latest/download/devilutionx-linux-aarch64.tar.xz"
-DATA_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/releases//latest/download/Diablo-Hellfire-v1.0.0_all.tar.gz"
+DATA_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/releases//latest/download/Diablo-Hellfire_all.tar.gz"
 ICON_URL="https://github.com/Zaratras-85/Lutris-Installer-Script/raw/refs/heads/main/Diablo-Hellfire_arm64/diablo.png"
 
 mkdir -p "$GAMEDIR"
@@ -15,7 +15,7 @@ echo "Downloading DevilutionX (arm64)..."
 curl -fL "$DEVILUTIONX_URL" -o "$TMPDIR/devilutionx.tar.xz"
 
 echo "Downloading 'Diablo-Hellfire'..."
-curl -fL "$DATA_URL" -o "$TMPDIR/Diablo-Hellfire-v1.0.0_all.tar.gz"
+curl -fL "$DATA_URL" -o "$TMPDIR/Diablo-Hellfire_all.tar.gz"
 
 echo "Downloading 'Diablo-Hellfire_Icon' to $GAMEDIR ..."
 ICON_FILE="$GAMEDIR/diablo.png"
@@ -25,7 +25,7 @@ echo "Installing 'DevolutionX engine' to $GAMEDIR ..."
 tar -xf "$TMPDIR/devilutionx.tar.xz" -C "$GAMEDIR"
 
 echo "Installing 'Diablo-Hellfire' to $GAMEDIR ..."
-tar -xf "$TMPDIR/Diablo-Hellfire-v1.0.0_all.tar.gz" -C "$GAMEDIR"
+tar -xf "$TMPDIR/Diablo-Hellfire_all.tar.gz" -C "$GAMEDIR"
 
 BIN_PATH="$(find "$GAMEDIR" -type f -iname "devilutionx" | head -n 1 || true)"
 if [ -z "$BIN_PATH" ]; then
